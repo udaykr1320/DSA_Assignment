@@ -172,10 +172,12 @@ gcc -std=c99 -Wall -Wextra -Werror c_engine/stack.c c_engine/expression.c c_engi
 node tests/test_api.js
 ```
 
-## 20. Team Member Details *(Editable Placeholders)*
+## 20. Author (Solo Project)
 | Name | USN | Role |
 |---|---|---|
-| `[Team Member 1]` | `[USN 1]` | C Stack & Expression Engine |
-| `[Team Member 2]` | `[USN 2]` | Node.js, Express & SQLite Backend |
-| `[Team Member 3]` | `[USN 3]` | Frontend UI & Stack Visualization |
-| `[Team Member 4]` | `[USN 4]` | Testing & Documentation |
+| `[Your Name]` | `[Your USN]` | Solo Developer (C Stack & Expression Engine, Node.js/Express & SQLite Backend, Frontend UI & Stack Visualization, Testing & Documentation) |
+
+## 21. License
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+
