@@ -90,11 +90,6 @@ You can also run the C calculator directly:
 
 The C program writes a JSON response containing the postfix expression, result, and stack trace to standard output. Errors are written to standard error and return a non-zero exit code. The backend passes the expression as a process argument with shell execution disabled.
 
-## Team members
-
-- Member 1: ____________________
-- Member 2: ____________________
-- Member 3: ____________________
 
 ## AI usage
 
