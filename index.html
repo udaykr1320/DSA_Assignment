@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10151c">
+  <title>StackCalc | Expression Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <a class="brand" href="/" aria-label="StackCalc home">
+        <span class="brand-mark" aria-hidden="true">▤</span>
+        <span>Stack<span class="accent">Calc</span></span>
+      </a>
+      <span class="header-note">Expression calculator · powered by C stacks</span>
+    </header>
+
+    <section class="workspace" aria-label="Expression calculator">
+      <div class="calculator card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">INFIX CALCULATOR</p>
+            <h1>Calculate with a stack.</h1>
+          </div>
+          <span class="status-dot" title="Ready"></span>
+        </div>
+
+        <form id="calculator-form">
+          <label class="input-label" for="expression">Expression</label>
+          <div class="input-wrap">
+            <input id="expression" name="expression" type="text" autocomplete="off"
+              placeholder="Try (10 + 5) * 2" maxlength="1024" aria-describedby="input-hint">
+            <span class="input-symbol" aria-hidden="true">⌨</span>
+          </div>
+          <p class="input-hint" id="input-hint">Use +, −, ×, ÷, %, ^ and parentheses.</p>
+
+          <div class="keypad" aria-label="Calculator keys">
+            <button type="button" class="key key-muted" data-value="(">(</button>
+            <button type="button" class="key key-muted" data-value=")">)</button>
+            <button type="button" class="key key-muted" data-action="backspace" aria-label="Backspace">⌫</button>
+            <button type="button" class="key key-operator" data-value="+">+</button>
+
+            <button type="button" class="key" data-value="7">7</button>
+            <button type="button" class="key" data-value="8">8</button>
+            <button type="button" class="key" data-value="9">9</button>
+            <button type="button" class="key key-operator" data-value="/">÷</button>
+
+            <button type="button" class="key" data-value="4">4</button>
+            <button type="button" class="key" data-value="5">5</button>
+            <button type="button" class="key" data-value="6">6</button>
+            <button type="button" class="key key-operator" data-value="*">×</button>
+
+            <button type="button" class="key" data-value="1">1</button>
+            <button type="button" class="key" data-value="2">2</button>
+            <button type="button" class="key" data-value="3">3</button>
+            <button type="button" class="key key-operator" data-value="-">−</button>
+
+            <button type="button" class="key key-operator" data-value="%">%</button>
+            <button type="button" class="key" data-value="0">0</button>
+            <button type="button" class="key" data-value=".">.</button>
+            <button type="button" class="key key-operator" data-value="^">^</button>
+          </div>
+          <div class="actions">
+            <button type="button" class="button button-secondary" id="clear-button">Clear</button>
+            <button type="submit" class="button button-primary">Calculate <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="error-message" id="error-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <section class="results card" aria-label="Calculation results" aria-live="polite">
+        <div class="result-heading">
+          <div>
+            <p class="eyebrow">YOUR RESULT</p>
+            <h2>Calculation</h2>
+          </div>
+          <span class="result-badge">STACK ALGORITHM</span>
+        </div>
+        <div class="answer-panel">
+          <span class="answer-label">FINAL ANSWER</span>
+          <output id="answer" class="answer">—</output>
+        </div>
+        <div class="expression-details">
+          <div class="detail-row">
+            <span>Infix expression</span>
+            <code id="infix-output">Waiting for input</code>
+          </div>
+          <div class="detail-row">
+            <span>Postfix expression</span>
+            <code id="postfix-output">—</code>
+          </div>
+        </div>
+        <div class="stack-section">
+          <div class="stack-title">
+            <div>
+              <p class="eyebrow">LIVE TRACE</p>
+              <h3>Stack visualization</h3>
+            </div>
+            <span id="step-count" class="step-count">0 steps</span>
+          </div>
+          <div id="stack-steps" class="stack-steps">
+            <p class="empty-state">Your postfix evaluation steps will appear here.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+    <footer>Infix → Postfix → Evaluation <span>·</span> all calculations run in C</footer>
+  </main>
+  <script src="/script.js" defer></script>
+</body>
+</html>

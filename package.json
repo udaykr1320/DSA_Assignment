@@ -1,0 +1,13 @@
+{
+  "name": "stackcalc",
+  "version": "1.0.0",
+  "description": "A simple infix expression calculator implemented with stacks in C.",
+  "main": "server.js",
+  "scripts": {
+    "build": "gcc -std=c11 -Wall -Wextra main.c -o stackcalc.exe -lm",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

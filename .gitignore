@@ -1,0 +1,4 @@
+node_modules/
+stackcalc
+stackcalc.exe
+npm-debug.log*
