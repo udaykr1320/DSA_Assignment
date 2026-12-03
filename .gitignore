@@ -1,4 +1,4 @@
-# Node.js
+﻿# Node.js
 node_modules/
 npm-debug.log*
 
@@ -7,6 +7,8 @@ c_engine/*.exe
 c_engine/*.o
 tests/*.exe
 tests/*.o
+stackcalc
+stackcalc.exe
 
 # Runtime database
 backend/database/*.db
