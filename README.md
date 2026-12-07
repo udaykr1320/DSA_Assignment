@@ -172,12 +172,7 @@ gcc -std=c99 -Wall -Wextra -Werror c_engine/stack.c c_engine/expression.c c_engi
 node tests/test_api.js
 ```
 
-## 20. Author (Solo Project)
-| Name | USN | Role |
-|---|---|---|
-| `[Your Name]` | `[Your USN]` | Solo Developer (C Stack & Expression Engine, Node.js/Express & SQLite Backend, Frontend UI & Stack Visualization, Testing & Documentation) |
 
-## 21. License
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 
