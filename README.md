@@ -172,6 +172,12 @@ gcc -std=c99 -Wall -Wextra -Werror c_engine/stack.c c_engine/expression.c c_engi
 node tests/test_api.js
 ```
 
+## 20. TEAM MEMBERS
+
+#1 1DS25AI100-SHREYAS NS
+#2 1DS25AI115-UDAY KR
+#3 1DS25AI035 GIRISH G
+
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
